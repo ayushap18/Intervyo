@@ -7,3 +7,4 @@ Session 504: tested feature 20, result OK
 Session 830: tested feature 24, result OK
 Session 297: tested feature 23, result OK
 Session 721: tested feature 25, result OK
+Session 941: tested feature 16, result OK
