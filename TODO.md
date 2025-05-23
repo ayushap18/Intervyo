@@ -2,3 +2,4 @@
 - [ ] Task 615: optimize function 21
 - [ ] Task 625: optimize function 40
 - [ ] Task 201: optimize function 14
+- [ ] Task 428: optimize function 41
