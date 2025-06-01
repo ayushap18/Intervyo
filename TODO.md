@@ -3,3 +3,4 @@
 - [ ] Task 625: optimize function 40
 - [ ] Task 201: optimize function 14
 - [ ] Task 428: optimize function 41
+- [ ] Task 925: optimize function 7
