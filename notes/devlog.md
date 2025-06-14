@@ -10,3 +10,4 @@ Session 721: tested feature 25, result OK
 Session 941: tested feature 16, result OK
 Session 482: tested feature 13, result OK
 Session 534: tested feature 6, result OK
+Session 2: tested feature 25, result OK
