@@ -3,3 +3,4 @@
 - Update 31679: improved module 48
 - Update 22361: improved module 30
 - Update 25067: improved module 30
+- Update 5374: improved module 8
