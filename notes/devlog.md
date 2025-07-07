@@ -13,3 +13,4 @@ Session 534: tested feature 6, result OK
 Session 2: tested feature 25, result OK
 Session 355: tested feature 28, result OK
 Session 976: tested feature 2, result OK
+Session 804: tested feature 1, result OK
