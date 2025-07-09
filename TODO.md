@@ -6,3 +6,4 @@
 - [ ] Task 925: optimize function 7
 - [ ] Task 883: optimize function 23
 - [ ] Task 175: optimize function 47
+- [ ] Task 787: optimize function 0
