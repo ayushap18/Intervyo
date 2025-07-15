@@ -7,3 +7,4 @@
 - [ ] Task 883: optimize function 23
 - [ ] Task 175: optimize function 47
 - [ ] Task 787: optimize function 0
+- [ ] Task 24: optimize function 31
