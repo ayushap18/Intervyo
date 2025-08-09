@@ -9,3 +9,4 @@
 - [ ] Task 787: optimize function 0
 - [ ] Task 24: optimize function 31
 - [ ] Task 821: optimize function 6
+- [ ] Task 943: optimize function 25
