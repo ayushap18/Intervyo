@@ -11,3 +11,4 @@
 - [ ] Task 821: optimize function 6
 - [ ] Task 943: optimize function 25
 - [ ] Task 397: optimize function 40
+- [ ] Task 480: optimize function 40
