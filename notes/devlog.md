@@ -17,3 +17,4 @@ Session 804: tested feature 1, result OK
 Session 874: tested feature 12, result OK
 Session 94: tested feature 5, result OK
 Session 473: tested feature 18, result OK
+Session 345: tested feature 15, result OK
