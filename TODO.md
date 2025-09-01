@@ -13,3 +13,4 @@
 - [ ] Task 397: optimize function 40
 - [ ] Task 480: optimize function 40
 - [ ] Task 437: optimize function 35
+- [ ] Task 445: optimize function 37
