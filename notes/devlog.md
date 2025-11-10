@@ -25,3 +25,4 @@ Session 496: tested feature 11, result OK
 Session 703: tested feature 15, result OK
 Session 180: tested feature 20, result OK
 Session 828: tested feature 4, result OK
+Session 21: tested feature 20, result OK
