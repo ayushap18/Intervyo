@@ -27,3 +27,4 @@ Session 180: tested feature 20, result OK
 Session 828: tested feature 4, result OK
 Session 21: tested feature 20, result OK
 Session 406: tested feature 15, result OK
+Session 681: tested feature 16, result OK
