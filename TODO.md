@@ -17,3 +17,4 @@
 - [ ] Task 633: optimize function 26
 - [ ] Task 566: optimize function 3
 - [ ] Task 295: optimize function 28
+- [ ] Task 581: optimize function 31
