@@ -30,3 +30,4 @@ Session 406: tested feature 15, result OK
 Session 681: tested feature 16, result OK
 Session 943: tested feature 0, result OK
 Session 963: tested feature 18, result OK
+Session 679: tested feature 24, result OK
