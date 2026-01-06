@@ -310,7 +310,7 @@ export default function LandingPage() {
       <section id="features" className="py-20 px-4 relative">
         <div className="max-w-7xl mx-auto">
           <div id="features-header" data-animate className={`text-center mb-16 fade-in-up ${isVisible['features-header'] ? 'visible' : ''}`}>
-            <h2 className="text-4xl md:text-5xl font-bold mb-4">Why Choose InterviewPro?</h2>
+            <h2 className="text-4xl md:text-5xl font-bold mb-4">Why Choose Intervyo?</h2>
             <p className="text-gray-400 text-lg">Everything you need to ace your interview</p>
           </div>
 
@@ -522,7 +522,7 @@ export default function LandingPage() {
           </div>
           
           <div className="border-t border-white/10 pt-8 text-center text-gray-400">
-            <p>&copy; 2024 InterviewPro. All rights reserved.</p>
+            <p>&copy; 2026 Intervyo. All rights reserved.</p>
           </div>
         </div>
       </footer>
