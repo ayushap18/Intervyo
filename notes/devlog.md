@@ -37,3 +37,4 @@ Session 98: tested feature 15, result OK
 Session 131: tested feature 12, result OK
 Session 753: tested feature 9, result OK
 Session 91: tested feature 9, result OK
+Session 724: tested feature 0, result OK
